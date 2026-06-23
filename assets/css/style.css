@@ -1,0 +1,12 @@
+.form-control.buy-product-form{
+    border: none; 
+    font-size: 30px !important; 
+}
+
+.buy-price-form{
+    display: flex;
+}
+
+.price-icon{
+    font-size: 40px !important;
+}
